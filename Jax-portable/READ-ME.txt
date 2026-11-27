@@ -1,0 +1,15 @@
+Jax (portable test build 3)
+
+1. Quit the old Jax first (tray icon by the clock > Quit).
+2. Unzip this folder anywhere (keep Jax.exe and WebView2Loader.dll together) and run Jax.exe.
+   If Windows says "Windows protected your PC": More info > Run anyway.
+
+New in this build
+- Emotes actually happen now (stretching, yawning, dozing off, coffee...) even while he roams.
+- He climbs: onto windows that aren't maximized, and up the outer edges of your screens.
+- Crossing between monitors no longer gets him stuck at the edge.
+- Settings > General > "Where he can go": all screens, or just one.
+- Settings > General > "How lively": calm, normal or lively.
+- Your city (and everything else) is now saved properly.
+- Settings > General > "Try a weather" shows what he does in the cold, rain, snow, heat...
+- Settings > Play: buttons to make him do any move or emote right now.
